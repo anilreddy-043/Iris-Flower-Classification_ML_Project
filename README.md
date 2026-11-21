@@ -167,23 +167,6 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### 6. Start Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-Open:
-
-```text
-Iris Flower Classification.ipynb
-```
-
-## Conclusion
-
-This project demonstrates an end-to-end machine learning classification workflow using the Iris dataset. Logistic Regression successfully classified the three Iris species with **96.67% accuracy**, demonstrating that the selected sepal and petal measurements provide useful information for species classification.
-
-## Author
 
 **Seelam Anil Reddy**
 

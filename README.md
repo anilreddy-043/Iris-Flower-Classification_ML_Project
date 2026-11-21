@@ -53,68 +53,6 @@ The project follows these steps:
 12. Generate a classification report
 13. Generate a confusion matrix
 
-## Features
-
-The following four features are used for prediction:
-
-* Sepal Length
-* Sepal Width
-* Petal Length
-* Petal Width
-
-The `Species` column is used as the target variable.
-
-## Train-Test Split
-
-The dataset is divided into:
-
-* **80% Training Data**
-* **20% Testing Data**
-
-The split uses `random_state=42` and stratification based on the target classes.
-
-## Machine Learning Model
-
-### Logistic Regression
-
-The project uses Logistic Regression for multiclass classification.
-
-```python
-from sklearn.linear_model import LogisticRegression
-
-model = LogisticRegression(max_iter=200)
-model.fit(X_train, y_train)
-```
-
-The trained model is then used to predict the species of flowers in the test dataset.
-
-## Model Evaluation
-
-The model achieved:
-
-**Accuracy: 96.67%**
-
-The test set contains 30 observations.
-
-### Classification Report
-
-| Class           | Precision | Recall | F1-Score |
-| --------------- | --------: | -----: | -------: |
-| Iris-setosa     |      1.00 |   1.00 |     1.00 |
-| Iris-versicolor |      1.00 |   0.90 |     0.95 |
-| Iris-virginica  |      0.91 |   1.00 |     0.95 |
-
-Overall accuracy is approximately **97%** on the test set.
-
-### Confusion Matrix
-
-```text
-[[10  0  0]
- [ 0  9  1]
- [ 0  0 10]]
-```
-
-The confusion matrix shows that most test samples were correctly classified, with only one `Iris-versicolor` sample classified differently.
 
 ## Results
 

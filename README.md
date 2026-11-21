@@ -157,19 +157,3 @@ python -m venv .venv
 
 **Windows:**
 
-```bash
-.venv\Scripts\activate
-```
-
-### 5. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-
-**Seelam Anil Reddy**
-
-Aspiring Data Scientist | Python Developer
-
-GitHub: [anilreddy-043](https://github.com/anilreddy-043)

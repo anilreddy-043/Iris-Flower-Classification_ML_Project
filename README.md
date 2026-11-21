@@ -122,38 +122,3 @@ The Logistic Regression model performed well on the Iris classification task, ac
 
 The model correctly identifies all tested `Iris-setosa` and `Iris-virginica` samples, while one `Iris-versicolor` sample was misclassified.
 
-## Project Structure
-
-```text
-Iris-Flower-Classification/
-│
-├── Iris Flower Classification.ipynb
-├── Iris.csv
-├── README.md
-└── requirements.txt
-```
-
-## How to Run the Project
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Navigate to the project folder
-
-```bash
-cd Iris-Flower-Classification
-```
-
-### 3. Create a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-### 4. Activate the virtual environment
-
-**Windows:**
-

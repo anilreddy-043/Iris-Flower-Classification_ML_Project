@@ -145,4 +145,16 @@ The model learns patterns from the training dataset and predicts whether a flowe
 
 **SEELAM ANIL REDDY**
 
-Aspiring Data Scientist | Python Developer |
+Aspiring Data Scientist | Python Developer | Machine Learning Enthusiast
+
+🔗 **GitHub:** [anilreddy-043](https://github.com/anilreddy-043)
+
+🔗 **LinkedIn:** [Anil Reddy](https://www.linkedin.com/in/anil-reddy-seelam/)
+
+## ⭐ Support
+
+If you find this project useful, please give this repository a ⭐ on GitHub!
+
+---
+
+**#Python #MachineLearning #DataScience #IrisClassification #ScikitLearn #ArtificialIntelligence**

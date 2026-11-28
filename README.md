@@ -9,6 +9,7 @@ This project uses the famous Iris dataset to classify flowers into three species
 The goal is to understand the complete Machine Learning workflow, including data preprocessing, exploratory data analysis, model training, evaluation, and prediction.
 
 ---
+<img width="1346" height="903" alt="image" src="https://github.com/user-attachments/assets/ce8799d6-0a14-4fb8-a2c3-fee5b0fd3a60" />
 
 ## 🎯 Objectives
 
